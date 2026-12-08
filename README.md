@@ -1,7 +1,9 @@
 # customer-churn-prediction
 This is my repository of basic, KNN, and a Decision Tree model to predict customer churn.
 
-# Structure
+## Statement of Purpose
+
+## Structure
 ~~~
 .
 ├── main.py                 # Entry point that runs the entire pipeline
@@ -30,3 +32,5 @@ This is my repository of basic, KNN, and a Decision Tree model to predict custom
         ├── eda.py
         └── performance.py
 ~~~
+
+## Getting Started
