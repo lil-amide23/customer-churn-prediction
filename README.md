@@ -2,7 +2,7 @@
 This is my repository of basic, KNN, and a Decision Tree model to predict customer churn.
 
 # Structure
-**.
+.
 ├── main.py                 # Entry point that runs the entire pipeline
 ├── requirements.txt        # Python dependencies
 ├── data/
