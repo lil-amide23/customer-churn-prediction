@@ -12,7 +12,24 @@ def split_dataset(clean_encoded_data, train_fraction = 0.70, validation_fraction
   )
 
   X_validation, X_test, y_validation, y_test = train_test_split(
-      X_temp, y_temp, test_size = test_fraction, random_state = random_seed, stratify = y_temp
+      X_temp, y_temp, test_size = validation_fraction, random_state = random_seed, stratify = y_temp
   )
 
-  return X_train, y_train, X_validation, y_validation, X_test, y_test
+  return X_train, X_validation, X_test, y_train, y_validation, y_test
+
+if __name__ == "__main__":
+    # Load already cleaned data
+    cleaned_encoded_data = pd.read_csv("data/processed/customer_churn_clean_encoded.csv")
+  
+    # Encode using above function
+    training, validation, testing = split_dataset(cleaned_encoded_data)
+  
+    # Ensure the processed directory exists
+    os.makedirs("data/processed", exist_ok=True)
+
+    # Save to processed folder
+    training.to_csv("data/processed/customer_churn_clean_encoded_train.csv", index=False)
+    validation.to_csv("data/processed/customer_churn_clean_encoded_validation.csv", index=False)
+    testing.to_csv("data/processed/customer_churn_clean_encoded_test.csv", index=False)
+  
+    print("All split datasets saved to processed folder.")
