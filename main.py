@@ -9,3 +9,13 @@ import seaborn as sns
 import pandas as pd
 import numpy as np
 
+def main():
+  print("---Loading data...")
+  raw_data = pd.read_csv("data/raw/customer_churn_raw.csv")
+
+  # Print shape of the raw dataset
+  print("Raw dataset shape: " + str(raw_data.shape))
+
+
+if __name__ == "__main__":
+    main()
