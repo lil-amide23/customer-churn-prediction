@@ -41,7 +41,6 @@ The pipeline wrangles, cleans, imputes, scales, and splits the raw data to be us
     │   ├── one_hot_encoding.py
     │   ├── scaling.py
     │   └── splitting_data.py
-    |
     ├── models/
     │   ├── baseline.py
     │   ├── decision_tree_classifier.py
