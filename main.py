@@ -94,6 +94,16 @@ def main():
   print("---Plotting ROC curves...")
   plot_roc_curve(y_validation, y_validation_probability_decision_tree, y_validation_probability_knn, y_validation_prediction_basline)
 
+  # Find the best model and then predict the target variable on the test set
+  best_model = decision_tree_classifier
+  best_model_label = "Decision Tree"
+  if decision_tree_roc_auc < knn_roc_auc:
+    best_model = knn_classifier
+    best_model_label = "13-KNN"
+
+  y_test_prediction = best_model.predict(X_test)
+  y_test_probability = best_model.predict_proba(X_test)[:, 1]
+  
   print("Complete.")
 if __name__ == "__main__":
     main()
