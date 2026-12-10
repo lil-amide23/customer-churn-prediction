@@ -74,7 +74,7 @@ def main():
   get_performance_comparison(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
 
   print("---Plotting ROC curves...")
-  plot_roc_curve(y_validation, y_validation_probability_decision_tree, y_validation_probability_knn)
+  auc_decision_tree = plot_roc_curve(y_validation, y_validation_probability_decision_tree, y_validation_probability_knn)
 
 if __name__ == "__main__":
     main()
