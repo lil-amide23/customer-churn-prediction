@@ -35,7 +35,7 @@ def get_performance_comparison(y_validation, y_pred_decision_tree, y_pred_knn, y
     ]
   
     summary = pd.DataFrame({'Metric': metrics, 'Baseline': baseline_scores, 'KNN': knn_scores, 'Decision Tree': decision_tree_scores})
-    summary.plot(x='Metric', kind='bar', figsize=(8, 5))
+    summary.plot(x='Metric', kind='bar', figsize=(14, 7))
     plt.ylim(0, 1)
     plt.title('Model Performance Comparison')
     plt.tight_layout()
