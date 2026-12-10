@@ -3,6 +3,7 @@ from src.data_handling.imputing import impute_datasets
 from src.data_handling.one_hot_encoding import one_hot_encode
 from src.data_handling.splitting_data import split_dataset
 from src.models.decision_tree_classifier import train_decision_tree_classifier
+from src.models.knn import ‎train_knn_classifier
 from src.visualization.confusion_matrices import plot_confusion_matrices
 
 from sklearn.metrics import confusion_matrix
@@ -23,6 +24,7 @@ def main():
     "min_samples_split": 2,
     "random_state": 2005
   }
+  n_neighbors = 13
   
   print("---Loading data...")
   raw_data = pd.read_csv("data/raw/customer_churn_raw.csv")
@@ -39,12 +41,21 @@ def main():
   print("---Creating train/validate/test datasets...")
   X_train, X_validation, X_test, y_train, y_validation, y_test = split_dataset(encoded_clean_df, 0.70, 0.15, 0.15, random_seed)
 
+  print("---Copying and scaling datasets for KNN model...")
+  knn_X_train = X_train
+  knn_X_validation = X_validation
+  knn_X_test = X_test
+
+  scaled_knn_X_train, scaled_knn_X_validation, scaled_knn_X_test = scale_for_knn(knn_X_train, knn_X_validation, knn_X_test)
+  
   print("---Imputing train/validate/test datasets...")
   imputed_clean_encoded_trainX, imputed_clean_encoded_validationX, imputed_clean_encoded_testX = impute_datasets(X_train, X_validation, X_test, random_seed)
 
   print("---Training a decision tree model...")
   decision_tree_classifier = train_decision_tree_classifier(imputed_clean_encoded_trainX, y_train, decision_tree_hyperparameters)
-  # need KNN here
+
+  print("---Training a KNN model (K = 13)...")
+  knn_classifier = train_knn_classifier(SCALED, y_train, n_neighbors)
   
   print("---Evaluating on validation set...")
   y_validation_prediction_decision_tree = decision_tree_classifier.predict(imputed_clean_encoded_validationX)
