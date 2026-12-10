@@ -68,7 +68,8 @@ def main():
   print("---Creating confusion matrices...")
   plot_confusion_matrices(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
 
-
+  print("---Evaluating performance comparison...")
+  # get_performance_comparison(y_val, y_val_pred_dumb, y_val_pred_knn)
   
 if __name__ == "__main__":
     main()
