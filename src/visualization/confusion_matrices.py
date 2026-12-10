@@ -10,8 +10,8 @@ def plot_confusion_matrices(y_validation, y_pred_decision_tree, y_pred_knn, y_pr
     confusion_knn = confusion_matrix(y_validation, y_pred_knn)
     confusion_baseline = confusion_matrix(y_validation, y_pred_baseline)
 
-    fig, axes = plt.subplots(1, 3, figsize=(10, 4))
-    
+    fig, axes = plt.subplots(1, 3, figsize=(14, 6))
+
     sns.heatmap(confusion_decision_tree, annot=True, fmt='d', cmap='Blues', ax=axes[0])
     axes[0].set_title("Decision Tree")
     
