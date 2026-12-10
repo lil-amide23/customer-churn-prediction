@@ -74,7 +74,7 @@ def main():
   get_performance_comparison(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
 
   print("---Calculating ROC-AUC scores...")
-  decision_tree_roc_auc = roc_auc_score(y_validation, y_probability_decision_tree)
+  decision_tree_roc_auc = roc_auc_score(y_validation, y_validation_probability_decision_tree)
   knn_roc_auc = roc_auc_score(y_validation, y_validation_probability_knn)
   
   print("---Plotting ROC curves...")
