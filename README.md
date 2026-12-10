@@ -6,7 +6,7 @@ This repository is meant to demonstrate how a K-Nearest Neighbors (KNN) and Deci
 
 The pipeline wrangles, cleans, imputes, scales, and splits the raw data to be used by the classifiers.
 
-## Structure
+## Repository Structure
 ~~~
 .
 ├── main.py                
