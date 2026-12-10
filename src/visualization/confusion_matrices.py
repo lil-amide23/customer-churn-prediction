@@ -4,9 +4,9 @@ import matplotlib.pyplot as plt
 from sklearn.metrics import confusion_matrix, accuracy_score, precision_score, recall_score, f1_score
 
 
-def plot_confusion_matrices(y_test, y_pred_decision_tree):
+def plot_confusion_matrices(y_validation, y_pred_decision_tree):
     #Plot confusion matrices for all 3 models
-    confusion_decision_tree = confusion_matrix(y_test, y_pred_decision_tree)
+    confusion_decision_tree = confusion_matrix(y_validation, y_pred_decision_tree)
 
     fig, axes = plt.subplots(1, 1, figsize=(10, 4))
     sns.heatmap(confusion_decision_tree, annot=True, fmt='d', cmap='Blues')
