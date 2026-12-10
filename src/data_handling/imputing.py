@@ -3,6 +3,7 @@ import os
 import pandas as pd
 
 def impute_datasets(clean_encoded_trainX, clean_encoded_validationX, clean_encoded_testX, random_seed):
+  '''Impute missing values using KNN (K = 6), fitted on a sample of 2000 rows of the clean, encoded dataset'''
   imputer = KNNImputer(n_neighbors = 6)
 
   # learn on a sample of the training data (too expensive for the whole thing :( )
