@@ -8,10 +8,11 @@ def plot_confusion_matrix(y_validation, y_pred, label):
     '''Plot a confusion matrix'''
     cm = confusion_matrix(y_validation, y_pred)
 
-    fig, axes = plt.subplots(1, 1, figsize=(12, 5))
-
-    sns.heatmap(cm, annot=True, fmt='d', cmap='Blues', ax=axes[0])
-    axes[0].set_title(label)
-     
+    plt.figure()
+    
+    sns.heatmap(cm, annot=True, fmt="d", cmap="Blues")
+    plt.title("Best Model (" + label + ") Confusion Matrix")
+    plt.xlabel("Predicted")
+    plt.ylabel("Actual")
     plt.tight_layout()
     plt.show()
