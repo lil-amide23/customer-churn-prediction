@@ -17,15 +17,15 @@ if __name__ == "__main__":
     cleaned_encoded_validation = pd.read_csv("data/processed/customer_churn_clean_encoded_validation.csv")
     cleaned_encoded_test = pd.read_csv("data/processed/customer_churn_clean_encoded_test.csv")
   
-    # Impute using above function
-    knn_scaled_imputed_clean_encoded_trainX, knn_scaled_imputed_clean_encoded_validationX, knn_scaled_imputed_clean_encoded_testX = scale_for_knn(cleaned_encoded_train, cleaned_encoded_validation, cleaned_encoded_test)
+    # Scale using above function
+    knn_scaled_clean_encoded_trainX, knn_scaled_clean_encoded_validationX, knn_scaled_clean_encoded_testX = scale_for_knn(cleaned_encoded_train, cleaned_encoded_validation, cleaned_encoded_test)
   
     # Ensure the processed directory exists
     os.makedirs("data/processed", exist_ok=True)
 
     # Save to processed folder
-    cleaned_encoded_train.to_csv("data/processed/knn_customer_churn_clean_encoded_scaled_imputed_train.csv", index=False)
-    cleaned_encoded_validation.to_csv("data/processed/knn_customer_churn_clean_encoded_scaled_imputed_validation.csv", index=False)
-    cleaned_encoded_test.to_csv("data/processed/knn_customer_churn_clean_encoded_scaled_imputed_test.csv", index=False)
+    knn_scaled_clean_encoded_trainX.to_csv("data/processed/knn_customer_churn_clean_encoded_scaled_train.csv", index=False)
+    knn_scaled_clean_encoded_validationX.to_csv("data/processed/knn_customer_churn_clean_encoded_scaled_validation.csv", index=False)
+    knn_scaled_clean_encoded_testX.to_csv("data/processed/knn_customer_churn_clean_encoded_scaled_test.csv", index=False)
   
     print("All scaled KNN datasets saved to processed folder.")
