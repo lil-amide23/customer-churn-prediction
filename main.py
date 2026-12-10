@@ -73,8 +73,12 @@ def main():
   print("---Evaluating performance comparison...")
   get_performance_comparison(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
 
+  print("---Calculating ROC-AUC scores...")
+  decision_tree_roc_auc = roc_auc_score(y_validation, y_probability_decision_tree)
+  knn_roc_auc = roc_auc_score(y_validation, y_validation_probability_knn)
+  
   print("---Plotting ROC curves...")
-  auc_decision_tree = plot_roc_curve(y_validation, y_validation_probability_decision_tree, y_validation_probability_knn)
+  plot_roc_curve(y_validation, y_validation_probability_decision_tree, y_validation_probability_knn)
 
 if __name__ == "__main__":
     main()
