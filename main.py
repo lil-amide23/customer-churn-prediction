@@ -45,6 +45,8 @@ def main():
   print("---Creating train/validate/test datasets...")
   X_train, X_validation, X_test, y_train, y_validation, y_test = split_dataset(encoded_clean_df, 0.70, 0.15, 0.15, random_seed)
 
+  print("type x_val: " + str(type(X_validation)))
+  
   print("---Copying and scaling datasets for KNN model...")
   knn_X_train = X_train
   knn_X_validation = X_validation
@@ -68,8 +70,8 @@ def main():
   y_validation_prediction_knn = knn_classifier.predict(knn_scaled_imputed_clean_encoded_validationX)
 
   # Predict using bad model
-  y_validation_prediction_basline = predict_validation(imputed_clean_encoded_validationX)
-  print(y_validation_prediction_basline)
+  # y_validation_prediction_basline = predict_validation(imputed_clean_encoded_validationX)
+  # print(y_validation_prediction_basline)
   
   y_validation_probability_decision_tree = decision_tree_classifier.predict_proba(imputed_clean_encoded_validationX)[:, 1]
   y_validation_probability_knn = knn_classifier.predict_proba(knn_scaled_imputed_clean_encoded_validationX)[:, 1]
