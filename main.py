@@ -41,8 +41,11 @@ def main():
   print("---Cleaning data...")
   clean_df = clean_dataset(raw_data, features_desired)
 
+  print("")
   print("---Doing EDA...")
+  
   do_eda(clean_df)
+  print("")
   
   print("---One-hot encoding data...")
   encoded_clean_df = one_hot_encode(clean_df)
@@ -106,6 +109,7 @@ def main():
   y_test_probability = best_model.predict_proba(X_test)[:, 1]
   plot_confusion_matrix(y_test, y_test_prediction, best_model_label)
   
+  print("")
   print("Complete.")
 if __name__ == "__main__":
     main()
