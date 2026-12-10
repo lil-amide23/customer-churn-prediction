@@ -6,11 +6,11 @@ from sklearn.metrics import confusion_matrix, accuracy_score, precision_score, r
 
 def plot_confusion_matrix(y_validation, y_pred, label):
     '''Plot a confusion matrix'''
-    confusion_matrix = confusion_matrix(y_validation, y_pred)
+    cm = confusion_matrix(y_validation, y_pred)
 
     fig, axes = plt.subplots(1, 1, figsize=(12, 5))
 
-    sns.heatmap(confusion_matrix, annot=True, fmt='d', cmap='Blues', ax=axes[0])
+    sns.heatmap(cm, annot=True, fmt='d', cmap='Blues', ax=axes[0])
     axes[0].set_title(label)
      
     plt.tight_layout()
