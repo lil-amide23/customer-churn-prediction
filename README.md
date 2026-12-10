@@ -14,9 +14,17 @@ This is my repository of basic, KNN, and a Decision Tree model to predict custom
 |   │   ├── customer_churn_clean.csv
 |   |   ├── customer_churn_clean_encoded_imputed_train.csv
 |   |   ├── customer_churn_clean_encoded_imputed_validation.csv
-|   |   ├──
-|   |   ├──
-|   |   ├──  
+|   |   ├── customer_churn_clean_encoded_imputed_test.csv
+|   |   ├── knn_scaled_imputed_clean_encoded_trainX.csv
+|   |   ├── knn_scaled_imputed_clean_encoded_validationX.csv
+|   |   ├── knn_scaled_imputed_clean_encoded_testX.csv
+|   |   ├── customer_churn_clean_encoded.csv
+|   |   ├── knn_customer_churn_clean_encoded_scaled_train.csv
+|   |   ├── knn_customer_churn_clean_encoded_scaled_validation.csv
+|   |   ├── knn_customer_churn_clean_encoded_scaled_test.csv
+|   |   ├── customer_churn_clean_encoded_train.csv
+|   |   ├── customer_churn_clean_encoded_validation.csv
+|   |   └── customer_churn_clean_encoded_test.csv
 |   └── raw/
 │       └── customer_churn_raw.csv
 ├── notebooks/
