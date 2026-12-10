@@ -3,6 +3,7 @@ from src.data_handling.imputing import impute_datasets
 from src.data_handling.one_hot_encoding import one_hot_encode
 from src.data_handling.splitting_data import split_dataset
 from src.models.decision_tree_classifier import train_decision_tree_classifier
+from src.visualization.confusion_matrices import plot_confusion_matrices
 
 from sklearn.metrics import confusion_matrix
 import matplotlib.pyplot as plt
@@ -51,6 +52,9 @@ def main():
   
   y_validation_probability_decision_tree = decision_tree_classifier.predict_proba(imputed_clean_encoded_validationX)[:, 1]
   # need KNN here
+
+  print("---Creating confusion matrices...")
+  plot_confusion_matrices(y_validation, y_validation_prediction_decision_tree)
 
 
   
