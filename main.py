@@ -3,6 +3,7 @@ from src.data_handling.imputing import impute_datasets
 from src.data_handling.one_hot_encoding import one_hot_encode
 from src.data_handling.splitting_data import split_dataset
 from src.data_handling.scaling import scale_for_knn
+from sec.models.baseline import predict_validation
 from src.models.decision_tree_classifier import train_decision_tree_classifier
 from src.models.knn import train_knn_classifier
 from src.visualization.confusion_matrices import plot_confusion_matrices
@@ -63,6 +64,10 @@ def main():
   print("---Evaluating on validation sets for all models...")
   y_validation_prediction_decision_tree = decision_tree_classifier.predict(imputed_clean_encoded_validationX)
   y_validation_prediction_knn = knn_classifier.predict(knn_scaled_imputed_clean_encoded_validationX)
+
+  # Predict using bad model
+  y_validation_prediction_basline = predict_validation(imputed_clean_encoded_validationX)
+  print(y_validation_prediction_basline)
   
   y_validation_probability_decision_tree = decision_tree_classifier.predict_proba(imputed_clean_encoded_validationX)[:, 1]
   y_validation_probability_knn = knn_classifier.predict_proba(knn_scaled_imputed_clean_encoded_validationX)[:, 1]
