@@ -3,7 +3,7 @@ from sklearn.metrics import roc_curve, roc_auc_score
 import matplotlib.pyplot as plt
 
 def plot_roc_curve(y_validation, y_probability_decision_tree, y_probability_knn, y_prediction_baseline):
-  # Make a ROC curve and also output the ROC-AUC score
+  '''Make a ROC curve and also output the ROC-AUC score for the 3 models'''
   fpr_decision_tree, tpr_decision_tree, _ = roc_curve(y_validation, y_probability_decision_tree)
   auc_decision_tree = roc_auc_score(y_validation, y_probability_decision_tree)
 
