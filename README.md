@@ -6,31 +6,32 @@ This is my repository of basic, KNN, and a Decision Tree model to predict custom
 ## Structure
 ~~~
 .
-├── main.py                 # Entry point that runs the entire pipeline
+├── main.py                
 ├── requirements.txt        # Python dependencies
+├── README.md               # Statement of purpose and instructions
 ├── data/
 │   ├── processed/          # Created after running the pipeline
 │   └── raw/
-│       └── card_transdata.csv
+│       └── customer_churn_raw.csv
 ├── notebooks/
-│   └── [name].ipynb
+│   └── customer_churn.ipynb
 └── src/
-    ├── data/
-    │   ├── load_data.py
-    │   ├── preprocess.py
-    │   └── split_data.py
+    ├── data_handling/
+    │   ├── cleaning.py
+    │   ├── imputing.py
+    │   ├── one_hot_encoding.py
+    │   ├── scaling.py
+    │   └── splitting_data.py
     ├── features/
     │   └── build_features.py
     ├── models/
-    │   ├── train_model.py
-    │   ├── basic_model.py
+    │   ├── baseline.py
+    │   ├── decision_tree_classifier.py
     │   └── knn_model.py
-    |   └── decision_tree_model.py
-    ├── utils/
-    │   └── helper_functions.py
     └── visualization/
-        ├── eda.py
-        └── performance.py
+        ├── confusion_matrices.py
+        ├── performance_comparison.py
+        └── roc.py
 ~~~
 
 ## Getting Started
