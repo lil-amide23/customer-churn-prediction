@@ -90,5 +90,6 @@ def main():
   print("---Plotting ROC curves...")
   plot_roc_curve(y_validation, y_validation_probability_decision_tree, y_validation_probability_knn, y_validation_prediction_basline)
 
+  print("Complete.")
 if __name__ == "__main__":
     main()
