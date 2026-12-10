@@ -12,6 +12,15 @@ import numpy as np
 def main():
   features_desired = ['Age', 'Gender', 'Tenure', 'Usage Frequency', 'Support Calls', 'Payment Delay', 'Subscription Type', 'Contract Length', 'Total Spend', 'Churn']
   random_seed = 2005
+  decision_tree_hyperparameters = {
+    "criterion": "gini",
+    "max_depth": 7,
+    "max_features": 8,
+    "max_leaf_nodes": 25,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "random_state": 2005
+  }
   
   print("---Loading data...")
   raw_data = pd.read_csv("data/raw/customer_churn_raw.csv")
@@ -30,6 +39,9 @@ def main():
 
   print("---Imputing train/validate/test datasets...")
   imputed_clean_encoded_trainX, imputed_clean_encoded_validationX, imputed_clean_encoded_testX = impute_datasets(X_train, X_validation, X_test, random_seed)
+
+  print("---Training a decision tree model...")
+  decision_tree_classifier = train_decision_tree_classifier(imputed_clean_encoded_trainX, y_train, decision_tree_hyperparameters)
 
 if __name__ == "__main__":
     main()
