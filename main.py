@@ -6,6 +6,7 @@ from src.data_handling.scaling import scale_for_knn
 from src.models.baseline import predict_validation
 from src.models.decision_tree_classifier import train_decision_tree_classifier
 from src.models.knn import train_knn_classifier
+from src.visualization.eda import do_eda
 from src.visualization.confusion_matrices import plot_confusion_matrices
 from src.visualization.performance_comparison import get_performance_comparison
 from src.visualization.roc import plot_roc_curve
@@ -39,6 +40,9 @@ def main():
   print("---Cleaning data...")
   clean_df = clean_dataset(raw_data, features_desired)
 
+  print("---Doing EDA"...)
+  do_eda(clean_df)
+  
   print("---One-hot encoding data...")
   encoded_clean_df = one_hot_encode(clean_df)
 
