@@ -6,6 +6,7 @@ from src.data_handling.scaling import scale_for_knn
 from src.models.decision_tree_classifier import train_decision_tree_classifier
 from src.models.knn import train_knn_classifier
 from src.visualization.confusion_matrices import plot_confusion_matrices
+from src.visualization.performance_comparison import get_performance_comparison
 
 from sklearn.metrics import confusion_matrix
 import matplotlib.pyplot as plt
@@ -69,7 +70,7 @@ def main():
   plot_confusion_matrices(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
 
   print("---Evaluating performance comparison...")
-  # get_performance_comparison(y_val, y_val_pred_dumb, y_val_pred_knn)
+  get_performance_comparison(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
   
 if __name__ == "__main__":
     main()
