@@ -2,6 +2,7 @@ import os
 import pandas as pd
 
 def one_hot_encode(data: pd.DataFrame):
+  '''Perform one-hot encoding on the dataframe to end up with no non-numeric columns'''
   train = data
 
   # one-hot endode subscriptions and contracts
