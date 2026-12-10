@@ -1,6 +1,6 @@
 from sklearn.metrics import confusion_matrix, accuracy_score, precision_score, recall_score, f1_score
 
-def get_performance_comparison(y_test, y_pred_decision_tree, y_pred_knn):
+def get_performance_comparison(y_validation, y_pred_decision_tree, y_pred_knn):
     # Make bar charts to compare all 3 models
     metrics = ['Accuracy', 'Precision', 'Recall', 'F1 Score']
     # baseline_scores = [
