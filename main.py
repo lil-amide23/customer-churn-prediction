@@ -40,7 +40,7 @@ def main():
   print("---Cleaning data...")
   clean_df = clean_dataset(raw_data, features_desired)
 
-  print("---Doing EDA"...)
+  print("---Doing EDA...")
   do_eda(clean_df)
   
   print("---One-hot encoding data...")
