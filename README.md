@@ -31,7 +31,9 @@ The pipeline wrangles, cleans, imputes, scales, and splits the raw data to be us
 |   └── raw/
 │       └── customer_churn_raw.csv
 ├── notebooks/
-│   └── customer_churn.ipynb
+│   ├── Baseline Classifier.ipynb
+|   ├── Decision Tree.ipynb
+|   └── KNN.ipynb
 └── src/
     ├── data_handling/
     │   ├── cleaning.py
