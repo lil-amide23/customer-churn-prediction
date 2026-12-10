@@ -76,6 +76,8 @@ def main():
   print("---Calculating ROC-AUC scores...")
   decision_tree_roc_auc = roc_auc_score(y_validation, y_validation_probability_decision_tree)
   knn_roc_auc = roc_auc_score(y_validation, y_validation_probability_knn)
+  print("ROC-AUC KNN: " + str(knn_roc_auc))
+  print("ROC-AUC Decision Tree: " + str(decision_tree_roc_auc))
   
   print("---Plotting ROC curves...")
   plot_roc_curve(y_validation, y_validation_probability_decision_tree, y_validation_probability_knn)
