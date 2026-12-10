@@ -1,6 +1,7 @@
 import pandas as pd
 import seaborn as sns
 import matplotlib.pyplot as plt
+import numpy as np
 
 def do_eda(cleaned_data: pd.DataFrame) -> None:
   numeric_train = cleaned_data.select_dtypes(include=np.number)
