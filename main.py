@@ -4,7 +4,7 @@ from src.data_handling.one_hot_encoding import one_hot_encode
 from src.data_handling.splitting_data import split_dataset
 from src.data_handling.scaling import scale_for_knn
 from src.models.decision_tree_classifier import train_decision_tree_classifier
-from src.models.knn import ‎train_knn_classifier
+from src.models.knn import train_knn_classifier
 from src.visualization.confusion_matrices import plot_confusion_matrices
 
 from sklearn.metrics import confusion_matrix
