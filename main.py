@@ -43,9 +43,16 @@ def main():
 
   print("---Training a decision tree model...")
   decision_tree_classifier = train_decision_tree_classifier(imputed_clean_encoded_trainX, y_train, decision_tree_hyperparameters)
-
+  # need KNN here
+  
   print("---Evaluating on validation set...")
   y_validation_prediction_decision_tree = decision_tree_classifier.predict(imputed_clean_encoded_validationX)
+  # need KNN here
+  
+  y_validation_probability_decision_tree = decision_tree_classifier.predict_proba(imputed_clean_encoded_validationX)[:, 1]
+  # need KNN here
 
+
+  
 if __name__ == "__main__":
     main()
