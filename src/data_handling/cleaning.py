@@ -2,6 +2,7 @@ import os
 import pandas as pd
 
 def clean_dataset(raw_data: pd.DataFrame, features_desired):
+  '''Clean the dataset by patching up missing values and dropping unneeded columns'''
   train = raw_data
   
   # immediately fix support calls and payment delay
