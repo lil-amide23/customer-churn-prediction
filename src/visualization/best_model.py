@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 from sklearn.metrics import confusion_matrix, accuracy_score, precision_score, recall_score, f1_score
 
 
-def plot_confusion_matrices(y_validation, y_pred, label):
+def plot_confusion_matrix(y_validation, y_pred, label):
     '''Plot a confusion matrix'''
     confusion_matrix = confusion_matrix(y_validation, y_pred)
 
