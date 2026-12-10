@@ -11,7 +11,13 @@ This is my repository of basic, KNN, and a Decision Tree model to predict custom
 ├── README.md               # Statement of purpose and instructions
 ├── data/
 │   ├── processed/          # Created after running the pipeline
-│   └── raw/
+|   │   ├── customer_churn_clean.csv
+|   |   ├── customer_churn_clean_encoded_imputed_train.csv
+|   |   ├── customer_churn_clean_encoded_imputed_validation.csv
+|   |   ├──
+|   |   ├──
+|   |   ├──  
+|   └── raw/
 │       └── customer_churn_raw.csv
 ├── notebooks/
 │   └── customer_churn.ipynb
