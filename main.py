@@ -7,6 +7,7 @@ from src.models.decision_tree_classifier import train_decision_tree_classifier
 from src.models.knn import train_knn_classifier
 from src.visualization.confusion_matrices import plot_confusion_matrices
 from src.visualization.performance_comparison import get_performance_comparison
+from src.visualization.roc import plot_roc_curve
 
 from sklearn.metrics import confusion_matrix
 import matplotlib.pyplot as plt
