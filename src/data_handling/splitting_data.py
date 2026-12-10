@@ -22,7 +22,7 @@ if __name__ == "__main__":
     cleaned_encoded_data = pd.read_csv("data/processed/customer_churn_clean_encoded.csv")
   
     # Encode using above function
-    training, validation, testing = split_dataset(cleaned_encoded_data)
+    training, validation, testing = split_dataset(cleaned_encoded_data, 0.70, 0.15, 0.15, 2005)
   
     # Ensure the processed directory exists
     os.makedirs("data/processed", exist_ok=True)
