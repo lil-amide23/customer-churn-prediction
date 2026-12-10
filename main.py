@@ -20,7 +20,10 @@ def main():
 
   print("---Cleaning data...")
   clean_df = clean_dataset(raw_data, features_desired)
-  print(clean_df.head(2))
+
+  print("---One-hot encoding data...")
+  encoded_clean_df = one_hot_encode(clean_df)
+  print(encoded_clean_df.head(2))
 
 if __name__ == "__main__":
     main()
