@@ -69,13 +69,13 @@ def main():
 
   # Predict using bad model
   y_validation_prediction_basline = predict_validation(X_validation)
-  print(y_validation_prediction_basline)
-  
+
+  #predict on the other 2 models
   y_validation_probability_decision_tree = decision_tree_classifier.predict_proba(imputed_clean_encoded_validationX)[:, 1]
   y_validation_probability_knn = knn_classifier.predict_proba(knn_scaled_imputed_clean_encoded_validationX)[:, 1]
 
   print("---Creating confusion matrices...")
-  plot_confusion_matrices(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
+  plot_confusion_matrices(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn, y_validation_prediction_basline)
 
   print("---Evaluating performance comparison...")
   get_performance_comparison(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
