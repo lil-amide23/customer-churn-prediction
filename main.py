@@ -46,7 +46,6 @@ def main():
   knn_X_train = X_train
   knn_X_validation = X_validation
   knn_X_test = X_test
-
   scaled_knn_X_train, scaled_knn_X_validation, scaled_knn_X_test = scale_for_knn(knn_X_train, knn_X_validation, knn_X_test)
   
   print("---Imputing train/validate/test datasets...")
