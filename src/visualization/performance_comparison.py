@@ -10,17 +10,17 @@ def get_performance_comparison(y_validation, y_pred_decision_tree, y_pred_knn):
     #     f1_score(y_test, y_pred_baseline)
     # ]
     knn_scores = [
-        accuracy_score(y_test, y_pred_knn),
-        precision_score(y_test, y_pred_knn),
-        recall_score(y_test, y_pred_knn),
-        f1_score(y_test, y_pred_knn)
+        accuracy_score(y_validation, y_pred_knn),
+        precision_score(y_validation, y_pred_knn),
+        recall_score(y_validation, y_pred_knn),
+        f1_score(y_validation, y_pred_knn)
     ]
 
     decision_tree_scores = [
-        accuracy_score(y_test, y_pred_decision_tree),
-        precision_score(y_test, y_pred_decision_tree),
-        recall_score(y_test, y_pred_decision_tree),
-        f1_score(y_test, y_pred_decision_tree)
+        accuracy_score(y_validation, y_pred_decision_tree),
+        precision_score(y_validation, y_pred_decision_tree),
+        recall_score(y_validation, y_pred_decision_tree),
+        f1_score(y_validation, y_pred_decision_tree)
     ]
   
     summary = pd.DataFrame({'Metric': metrics, 'KNN': knn_scores, 'Decision Tree': decision_tree_scores})
