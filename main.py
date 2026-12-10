@@ -28,5 +28,8 @@ def main():
   print("---Creating train/validate/test datasets...")
   X_train, X_validation, X_test, y_train, y_validation, y_test = split_dataset(encoded_clean_df, 0.70, 0.15, 0.15, random_seed)
 
+  print("---Imputing train/validate/test datasets...")
+  imputed_clean_encoded_trainX, imputed_clean_encoded_validationX, imputed_clean_encoded_testX = impute_datasets(X_train, X_validation, X_test, random_seed)
+
 if __name__ == "__main__":
     main()
