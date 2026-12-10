@@ -2,6 +2,7 @@ from src.data_handling.cleaning import clean_dataset
 from src.data_handling.imputing import impute_datasets
 from src.data_handling.one_hot_encoding import one_hot_encode
 from src.data_handling.splitting_data import split_dataset
+from src.models.decision_tree_classifier import train_decision_tree_classifier
 
 from sklearn.metrics import confusion_matrix
 import matplotlib.pyplot as plt
