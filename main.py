@@ -78,7 +78,7 @@ def main():
   plot_confusion_matrices(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn, y_validation_prediction_basline)
 
   print("---Evaluating performance comparison...")
-  get_performance_comparison(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
+  get_performance_comparison(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn, y_validation_prediction_basline)
 
   print("---Calculating ROC-AUC scores...")
   decision_tree_roc_auc = roc_auc_score(y_validation, y_validation_probability_decision_tree)
