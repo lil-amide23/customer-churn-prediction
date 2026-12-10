@@ -104,6 +104,7 @@ def main():
 
   y_test_prediction = best_model.predict(X_test)
   y_test_probability = best_model.predict_proba(X_test)[:, 1]
+  plot_confusion_matrix(y_test, y_test_prediction, best_model_label)
   
   print("Complete.")
 if __name__ == "__main__":
