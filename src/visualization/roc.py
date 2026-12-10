@@ -3,6 +3,19 @@ from sklearn.metrics import roc_curve, roc_auc_score
 import matplotlib.pyplot as plt
 
 def plot_roc_curve(y_validation, y_probability_decision_tree, y_probability_knn=0):
+  fpr, tpr, _ = roc_curve(y_validation, y_probability_decision_tree)
+  auc = roc_auc_score(y_validation, y_probability_decision_tree)
+  plt.figure()
+  plt.plot(fpr, tpr, label=f"AUC = {auc:.3f}")
+  plt.plot([0, 1], [0, 1], "--", color="gray")
+  plt.xlabel("False Positive Rate")
+  plt.ylabel("True Positive Rate")
+  plt.title(f"ROC Curve - DT (AUC={auc:.3f})")
+  plt.legend()
+  plt.tight_layout()
+  plt.show()
+  return auc
+
   # Make a ROC curve and also output the ROC-AUC score
     # fpr_decision_tree, tpr_decision_tree, _ = roc_curve(y_validation, y_probability_decision_tree)
     # auc_decision_tree = roc_auc_score(y_validation, fpr_decision_tree)
@@ -20,16 +33,3 @@ def plot_roc_curve(y_validation, y_probability_decision_tree, y_probability_knn=
     # plt.tight_layout()
     # plt.show()
     # return auc_decision_tree
-      """Plot a ROC curve and return the AUC."""
-    fpr, tpr, _ = roc_curve(y_validation, y_probability_decision_tree)
-    auc = roc_auc_score(y_validation, y_probability_decision_tree)
-    plt.figure()
-    plt.plot(fpr, tpr, label=f"AUC = {auc:.3f}")
-    plt.plot([0, 1], [0, 1], "--", color="gray")
-    plt.xlabel("False Positive Rate")
-    plt.ylabel("True Positive Rate")
-    plt.title(f"ROC Curve - DT (AUC={auc:.3f})")
-    plt.legend()
-    plt.tight_layout()
-    plt.show()
-    return auc
