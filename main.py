@@ -71,6 +71,9 @@ def main():
 
   print("---Evaluating performance comparison...")
   get_performance_comparison(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
+
+  print("---Plotting ROC curves...")
   
+
 if __name__ == "__main__":
     main()
