@@ -56,6 +56,7 @@ def main():
   knn_scaled_imputed_clean_encoded_trainX, knn_scaled_imputed_clean_encoded_validationX, knn_scaled_imputed_clean_encoded_testX = impute_datasets(scaled_knn_X_train, scaled_knn_X_validation, scaled_knn_X_test, random_seed)
 
   print(" ================================================ Type of validation data: " + str(type(imputed_clean_encoded_validationX)))
+  print(imputed_clean_encoded_validationX)
   
   print("---Training a decision tree model...")
   decision_tree_classifier = train_decision_tree_classifier(imputed_clean_encoded_trainX, y_train, decision_tree_hyperparameters)
