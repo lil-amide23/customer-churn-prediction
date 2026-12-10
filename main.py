@@ -9,7 +9,7 @@ from src.visualization.confusion_matrices import plot_confusion_matrices
 from src.visualization.performance_comparison import get_performance_comparison
 from src.visualization.roc import plot_roc_curve
 
-from sklearn.metrics import confusion_matrix
+from sklearn.metrics import confusion_matrix, roc_auc_score
 import matplotlib.pyplot as plt
 import seaborn as sns
 import pandas as pd
