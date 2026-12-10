@@ -58,7 +58,7 @@ def main():
   print("---Training a KNN model (K = 13)...")
   knn_classifier = train_knn_classifier(knn_scaled_imputed_clean_encoded_trainX, y_train, n_neighbors)
   
-  print("---Evaluating on validation set...")
+  print("---Evaluating on validation sets for all models...")
   y_validation_prediction_decision_tree = decision_tree_classifier.predict(imputed_clean_encoded_validationX)
   y_validation_prediction_knn = knn_classifier.predict(knn_scaled_imputed_clean_encoded_validationX)
   
