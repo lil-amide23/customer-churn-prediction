@@ -4,7 +4,7 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 
 def get_performance_comparison(y_validation, y_pred_decision_tree, y_pred_knn, y_pred_baseline):
-    # Make bar charts to compare all 3 models
+    '''Make bar charts to compare all 3 models by Accuracy, Precision, Recall, and F1 score'''
     metrics = ['Accuracy', 'Precision', 'Recall', 'F1 Score']
     # baseline_scores = [
     #     accuracy_score(y_test, y_pred_baseline),
