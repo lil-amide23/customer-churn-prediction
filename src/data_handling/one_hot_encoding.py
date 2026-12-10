@@ -45,7 +45,7 @@ def one_hot_encode(data: pd.DataFrame):
   
   else: encoded_train = train
   
-  return encoded_data
+  return encoded_train
 
 
 if __name__ == "__main__":
