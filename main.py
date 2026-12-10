@@ -10,12 +10,17 @@ import pandas as pd
 import numpy as np
 
 def main():
+  features_desired = ['Age', 'Gender', 'Tenure', 'Usage Frequency', 'Support Calls', 'Payment Delay', 'Subscription Type', 'Contract Length', 'Total Spend', 'Churn']
+  
   print("---Loading data...")
   raw_data = pd.read_csv("data/raw/customer_churn_raw.csv")
 
   # Print shape of the raw dataset
   print("Raw dataset shape: " + str(raw_data.shape))
 
+  print("---Cleaning data...")
+  clean_df = clean_dataset(raw_data, features_desired)
+  print("Cleaned.")
 
 if __name__ == "__main__":
     main()
