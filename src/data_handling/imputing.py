@@ -24,10 +24,16 @@ if __name__ == "__main__":
     cleaned_encoded_train = pd.read_csv("data/processed/customer_churn_clean_encoded_train.csv")
     cleaned_encoded_validation = pd.read_csv("data/processed/customer_churn_clean_encoded_validation.csv")
     cleaned_encoded_test = pd.read_csv("data/processed/customer_churn_clean_encoded_test.csv")
-  
-    # Impute using above function
+
+    # Load scaled datasets for KNN
+    knn_cleaned_encoded_train = pd.read_csv("data/processed/knn_customer_churn_clean_encoded_scaled_train.csv")
+    knn_cleaned_encoded_validation = pd.read_csv("data/processed/knn_customer_churn_clean_encoded_scaled_validation.csv")
+    knn_cleaned_encoded_test = pd.read_csv("data/processed/knn_customer_churn_clean_encoded_scaled_test.csv")
+    
+  # Impute using above function
     imputed_clean_encoded_trainX, imputed_clean_encoded_validationX, imputed_clean_encoded_testX = impute_datasets(cleaned_encoded_train, cleaned_encoded_validation, cleaned_encoded_test)
-  
+    knn_imputed_clean_encoded_trainX, knn_imputed_clean_encoded_validationX, knn_imputed_clean_encoded_testX = impute_datasets(knn_cleaned_encoded_train, knn_cleaned_encoded_validation, knn_cleaned_encoded_test)
+
     # Ensure the processed directory exists
     os.makedirs("data/processed", exist_ok=True)
 
@@ -35,5 +41,9 @@ if __name__ == "__main__":
     cleaned_encoded_train.to_csv("data/processed/customer_churn_clean_encoded_imputed_train.csv", index=False)
     cleaned_encoded_validation.to_csv("data/processed/customer_churn_clean_encoded_imputed_validation.csv", index=False)
     cleaned_encoded_test.to_csv("data/processed/customer_churn_clean_encoded_imputed_test.csv", index=False)
+
+    knn_cleaned_encoded_train.to_csv("data/processed/knn_scaled_imputed_clean_encoded_trainX.csv", index=False)
+    knn_cleaned_encoded_validation.to_csv("data/processed/knn_scaled_imputed_clean_encoded_validationX.csv", index=False)
+    knn_cleaned_encoded_test.to_csv("data/processed/knn_scaled_imputed_clean_encoded_testX.csv", index=False)
   
     print("All imputed datasets saved to processed folder.")
