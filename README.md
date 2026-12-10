@@ -58,4 +58,4 @@ The pipeline wrangles, cleans, imputes, scales, and splits the raw data to be us
 ``seaborn==0.13.2``
 
 ## Getting Started
-Clone the repository and create a virtual environment with the required versions of python, pandas, etc. in `requirements.txt`. Run `git pull` and then `python main.py` to run the pipeline.
+Clone the repository and create a virtual environment with the required versions of python, pandas, etc. in `requirements.txt`. Run `python main.py` to run the pipeline.
