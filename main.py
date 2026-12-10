@@ -11,6 +11,7 @@ import numpy as np
 
 def main():
   features_desired = ['Age', 'Gender', 'Tenure', 'Usage Frequency', 'Support Calls', 'Payment Delay', 'Subscription Type', 'Contract Length', 'Total Spend', 'Churn']
+  random_seed = 2005
   
   print("---Loading data...")
   raw_data = pd.read_csv("data/raw/customer_churn_raw.csv")
@@ -23,7 +24,9 @@ def main():
 
   print("---One-hot encoding data...")
   encoded_clean_df = one_hot_encode(clean_df)
-  print(encoded_clean_df.head(2))
+
+  print("---Creating train/validate/test datasets...")
+  X_train, X_validation, X_test, y_train, y_validation, y_test = split_dataset(encoded_clean_df, 0.70, 0.15, 0.15, random_seed)
 
 if __name__ == "__main__":
     main()
