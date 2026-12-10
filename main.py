@@ -44,5 +44,8 @@ def main():
   print("---Training a decision tree model...")
   decision_tree_classifier = train_decision_tree_classifier(imputed_clean_encoded_trainX, y_train, decision_tree_hyperparameters)
 
+  print("---Evaluating on validation set...")
+  y_validation_prediction_decision_tree = decision_tree_classifier.predict(imputed_clean_encoded_validationX)
+
 if __name__ == "__main__":
     main()
