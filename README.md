@@ -1,5 +1,5 @@
 # customer-churn-prediction
-This is my repository of baseline, KNN, and a Decision Tree model to predict customer churn.
+This is my repository of baseline, KNN, and Decision Tree models to predict customer churn.
 
 ## Statement of Purpose
 This repository is meant to demonstrate how a K-Nearest Neighbors (KNN) and Decision Tree classifier compare against a simple baseline classifier designed to predict whether a customer will churn (cancel their subscription) or not.
