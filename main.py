@@ -20,7 +20,7 @@ def main():
 
   print("---Cleaning data...")
   clean_df = clean_dataset(raw_data, features_desired)
-  print("Cleaned.")
+  print(clean_df.head(2))
 
 if __name__ == "__main__":
     main()
