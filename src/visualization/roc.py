@@ -12,13 +12,13 @@ def plot_roc_curve(y_validation, y_probability_decision_tree, y_probability_knn)
 
   fig, axes = plt.subplots(1, 2, figsize=(10, 4))
 
-  axes[0].figure()
+  # axes[0].figure()
   axes[0].plot(fpr_decision_tree, tpr_decision_tree, label=f"AUC = {auc_decision_tree:.3f}")
   axes[0].plot([0, 1], [0, 1], "--", color="gray")
   axes[0].set_xlabel("False Positive Rate")
   axes[0].set_ylabel("True Positive Rate")
-  axes[0].set_title(f"ROC Curve - Decision Tree (AUC={auc:.3f})")
-  plt.legend()
+  axes[0].set_title(f"ROC Curve - Decision Tree (AUC={auc_decision_tree:.3f})")
+  axes[0].legend()
   
   plt.tight_layout()
   plt.show()
