@@ -7,7 +7,7 @@ def plot_roc_curve(y_validation, y_probability_decision_tree, y_probability_knn)
     fpr_decision_tree, tpr_decision_tree, _ = roc_curve(y_validation, y_probability_decision_tree)
     auc_decision_tree = roc_auc_score(y_validation, fpr_decision_tree)
 
-    fig, axes = plt.subplots(1, 2, figsize=(10, 4))
+    fig, axes = plt.subplots(1, 1, figsize=(10, 4))
 
     axes[0].figure()
     axes[0].plot(fpr_decision_tree, tpr_decision_tree, label=f"AUC = {auc_decision_tree:.3f}")
