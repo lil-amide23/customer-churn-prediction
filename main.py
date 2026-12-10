@@ -3,7 +3,7 @@ from src.data_handling.imputing import impute_datasets
 from src.data_handling.one_hot_encoding import one_hot_encode
 from src.data_handling.splitting_data import split_dataset
 from src.data_handling.scaling import scale_for_knn
-from sec.models.baseline import predict_validation
+from src.models.baseline import predict_validation
 from src.models.decision_tree_classifier import train_decision_tree_classifier
 from src.models.knn import train_knn_classifier
 from src.visualization.confusion_matrices import plot_confusion_matrices
