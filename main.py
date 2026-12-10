@@ -60,13 +60,13 @@ def main():
   
   print("---Evaluating on validation set...")
   y_validation_prediction_decision_tree = decision_tree_classifier.predict(imputed_clean_encoded_validationX)
-  # need KNN here
+  y_validation_prediction_knn = knn_classifier.predict(knn_scaled_imputed_clean_encoded_validationX)
   
   y_validation_probability_decision_tree = decision_tree_classifier.predict_proba(imputed_clean_encoded_validationX)[:, 1]
-  # need KNN here
+  y_validation_probability_knn = knn_classifier.predict_proba(knn_scaled_imputed_clean_encoded_validationX)[:, 1]
 
   print("---Creating confusion matrices...")
-  plot_confusion_matrices(y_validation, y_validation_prediction_decision_tree)
+  plot_confusion_matrices(y_validation, y_validation_prediction_decision_tree, y_validation_prediction_knn)
 
 
   
