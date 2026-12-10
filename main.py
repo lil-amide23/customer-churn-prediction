@@ -41,6 +41,9 @@ def main():
   print("---Cleaning data...")
   clean_df = clean_dataset(raw_data, features_desired)
 
+  # Print shape of the clean dataset
+  print("Clean dataset shape: " + str(clean_df.shape))
+
   print("")
   print("---Doing EDA...")
   
