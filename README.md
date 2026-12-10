@@ -51,11 +51,11 @@ The pipeline wrangles, cleans, imputes, scales, and splits the raw data to be us
 ~~~
 
 ## Dependencies
-``pandas==2.2.3
-numpy==1.26.4
-scikit-learn==1.5.2
-matplotlib==3.9.2
-seaborn==0.13.2``
+``pandas==2.2.3``
+``numpy==1.26.4``
+``scikit-learn==1.5.2``
+``matplotlib==3.9.2``
+``seaborn==0.13.2``
 
 ## Getting Started
 Clone the repository and create a virtual environment with the required versions of python, pandas, etc. in `requirements.txt`. Run `git pull` and then `python main.py` to run the pipeline.
