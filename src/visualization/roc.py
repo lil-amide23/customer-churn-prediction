@@ -13,7 +13,7 @@ def plot_roc_curve(y_validation, y_probability_decision_tree, y_probability_knn,
   fpr_baseline, tpr_baseline, _ = roc_curve(y_validation, y_prediction_baseline)
   auc_baseline = roc_auc_score(y_validation, y_prediction_baseline)
 
-  fig, axes = plt.subplots(1, 3, figsize=(10, 4))
+  fig, axes = plt.subplots(1, 3, figsize=(15, 7))
 
   axes[0].plot(fpr_decision_tree, tpr_decision_tree, label=f"AUC = {auc_decision_tree:.3f}")
   axes[0].plot([0, 1], [0, 1], "--", color="gray")
