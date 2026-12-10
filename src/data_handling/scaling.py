@@ -3,6 +3,7 @@ import os
 import pandas as pd
 
 def scale_for_knn(X_train, X_validation, X_test):
+  '''Perform robust scaling on the training, validation, and test sets'''
   scaler = RobustScaler()
   scaled_X_train = pd.DataFrame(scaler.fit_transform(X_train))
   scaled_X_validation = pd.DataFrame(scaler.transform(X_validation))
