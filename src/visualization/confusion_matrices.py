@@ -5,7 +5,7 @@ from sklearn.metrics import confusion_matrix, accuracy_score, precision_score, r
 
 
 def plot_confusion_matrices(y_validation, y_pred_decision_tree, y_pred_knn, y_pred_baseline):
-    #Plot confusion matrices for all 3 models
+    '''Plot confusion matrices for all 3 models'''
     confusion_decision_tree = confusion_matrix(y_validation, y_pred_decision_tree)
     confusion_knn = confusion_matrix(y_validation, y_pred_knn)
     confusion_baseline = confusion_matrix(y_validation, y_pred_baseline)
